@@ -48,6 +48,15 @@ const SEED_USERS = [
     accountNumber: '8800-1024-03',
     balance: 19200000,
     role: 'customer'
+  },
+  {
+    username: 'raihan',
+    password: 'HackerPass123',
+    fullName: 'Raihan Nafis',
+    email: 'youre@hacked.com',
+    accountNumber: '8800-6666-66',
+    balance: 0,
+    role: 'customer'
   }
 ];
 
