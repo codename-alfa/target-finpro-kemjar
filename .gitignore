@@ -4,3 +4,4 @@ frontend/.next/
 .env
 logs/*.log
 !.gitkeep
+.venv/
